@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechBot — Panel de Analítica y Métrica</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-icon">📊</div>
+      <div>
+        <h1 class="brand-title">Dashboard de Analítica</h1>
+        <div class="status-badge">
+          <span>Conversaciones & Métricas NLP</span>
+        </div>
+      </div>
+    </div>
+    <a href="/" class="nav-link">💬 Volver al Chat</a>
+  </header>
+
+  <!-- Content -->
+  <main style="max-width: 1100px; margin: 2rem auto; padding: 0 1rem; width: 100%;">
+
+    <!-- KPI Metric Cards -->
+    <div class="dashboard-grid">
+      <div class="metric-card">
+        <span class="metric-title">Total Interacciones</span>
+        <span class="metric-value" id="kpiMessages">0</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-title">Sesiones Únicas</span>
+        <span class="metric-value" id="kpiSessions">0</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-title">Intent Más Frecuente</span>
+        <span class="metric-value" id="kpiTopIntent" style="font-size: 1.3rem;">-</span>
+      </div>
+      <div class="metric-card">
+        <span class="metric-title">Estado del Modelo NLP</span>
+        <span class="metric-value" style="color: #22c55e; font-size: 1.3rem;">Entrenado ✓</span>
+      </div>
+    </div>
+
+    <!-- Intent Chart -->
+    <div class="chart-card">
+      <h2 style="font-size: 1.1rem; margin-bottom: 1rem; color: var(--text-main);">📊 Distribución de Intenciones (Intents)</h2>
+      <canvas id="intentsChart" height="100"></canvas>
+    </div>
+
+    <!-- Recent Logs Table -->
+    <div class="table-card">
+      <h2 style="font-size: 1.1rem; margin-bottom: 1rem; color: var(--text-main);">📋 Registro de Interacciones Recientes</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Fecha/Hora</th>
+            <th>Sesión</th>
+            <th>Mensaje del Usuario</th>
+            <th>Intent Detectado</th>
+            <th>Confianza</th>
+          </tr>
+        </thead>
+        <tbody id="logsTableBody">
+          <tr>
+            <td colspan="5" style="text-align: center; color: var(--text-muted);">Cargando registros...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </main>
+
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

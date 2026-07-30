@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechBot — Chatbot de Soporte Técnico con IA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="navbar">
+    <div class="brand">
+      <div class="brand-icon">🤖</div>
+      <div>
+        <h1 class="brand-title">TechBot Support</h1>
+        <div class="status-badge">
+          <span class="dot-online"></span>
+          <span>Nivel 1 • En línea (NLP Active)</span>
+        </div>
+      </div>
+    </div>
+    <a href="/dashboard" class="nav-link">📊 Ver Analítica</a>
+  </header>
+
+  <!-- Content -->
+  <main class="main-layout">
+    <div class="chat-container">
+      
+      <!-- Message Stream -->
+      <div class="chat-messages" id="chatMessages">
+        <!-- Initial Bot Message -->
+        <div class="message bot">
+          <div class="avatar">🤖</div>
+          <div class="bubble">
+            ¡Hola! 👋 Soy <strong>TechBot</strong>, tu asistente virtual de Soporte Técnico.<br><br>
+            ¿En qué te puedo ayudar hoy? Selecciona una de las sugerencias o escribe tu consulta abajo.
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Reply Suggestions -->
+      <div class="quick-replies">
+        <button class="quick-btn" onclick="sendQuickReply('Tengo problemas con mi internet')">🌐 Internet Lento</button>
+        <button class="quick-btn" onclick="sendQuickReply('Olvidé mi contraseña')">🔑 Reset Contraseña</button>
+        <button class="quick-btn" onclick="sendQuickReply('Mi computadora está muy lenta')">⚡ PC Lenta</button>
+        <button class="quick-btn" onclick="sendQuickReply('Me salió una pantalla azul')">💻 Pantalla Azul</button>
+        <button class="quick-btn" onclick="sendQuickReply('Quiero hablar con un agente humano')">👨‍💻 Soporte Humano</button>
+      </div>
+
+      <!-- Input Bar -->
+      <div class="chat-input-container">
+        <form class="input-form" id="chatForm">
+          <input 
+            type="text" 
+            id="userInput" 
+            class="chat-input" 
+            placeholder="Describe tu problema técnico (ej: no puedo conectar mi wifi)..." 
+            autocomplete="off"
+            required
+          >
+          <button type="submit" class="send-btn" id="sendBtn">
+            <span>Enviar</span>
+            <span>➔</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/chat.js"></script>
+</body>
+</html>

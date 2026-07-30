@@ -1,0 +1,122 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": [
+        "hola",
+        "buenos dias",
+        "buenas tardes",
+        "buenas noches",
+        "hay alguien ahi?",
+        "saludos",
+        "inicio",
+        "ayuda"
+      ],
+      "responses": [
+        "¡Hola! Soy **TechBot**, tu asistente de soporte técnico. ¿En qué te puedo ayudar hoy? Puedes preguntarme sobre problemas de internet, contraseñas, lentitud de PC o fallas de software.",
+        "¡Hola! Bienvenido a Soporte Técnico. Platícame el problema que estás experimentando para ayudarte a resolverlo."
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "adios",
+        "hasta luego",
+        "gracias por la ayuda",
+        "ya quedo",
+        "muchas gracias",
+        "chao",
+        "nos vemos"
+      ],
+      "responses": [
+        "¡Fue un placer ayudarte! Si vuelves a tener algún problema técnico, aquí estaré.",
+        "¡Que tengas un excelente día! Recuerda guardar tu número de ticket si requieres seguimiento."
+      ]
+    },
+    {
+      "tag": "internet_lento",
+      "patterns": [
+        "mi internet esta muy lento",
+        "no carga ninguna pagina web",
+        "se desconecta la red wifi",
+        "no tengo conexion a internet",
+        "falla la red",
+        "sin acceso a la red",
+        "el wifi no funciona"
+      ],
+      "responses": [
+        "🛠️ **Diagnóstico de Red / Wi-Fi:**\n1. Desconecta el módem/router de la corriente eléctrica por 30 segundos y vuelve a conectarlo.\n2. Verifica si la luz de **DSL / Internet** enciende en verde.\n3. Si estás por Wi-Fi, intenta conectarte mediante cable Ethernet.\n4. Ejecuta en tu consola `ipconfig /flushdns` para limpiar la caché DNS.\n\n¿Persiste el problema después de reiniciar el módem?"
+      ]
+    },
+    {
+      "tag": "reset_password",
+      "patterns": [
+        "olvide mi contraseña",
+        "como cambio mi clave",
+        "no puedo iniciar sesion",
+        "cuenta bloqueada",
+        "recuperar password",
+        "restablecer acceso",
+        "cambiar mi contraseña"
+      ],
+      "responses": [
+        "🔑 **Restablecimiento de Contraseña:**\n1. Ingresa a la ventana de inicio de sesión y haz clic en **'¿Olvidaste tu contraseña?'**.\n2. Ingresa tu correo corporativo.\n3. Te llegará un enlace de recuperación con vigencia de 15 minutos.\n\n⚠️ Si tu cuenta está **bloqueada por intentos fallidos**, requiere desbloqueo por un administrador."
+      ]
+    },
+    {
+      "tag": "pc_lenta",
+      "patterns": [
+        "mi computadora esta muy lenta",
+        "se traba la pc",
+        "tarda mucho en prender",
+        "mi laptop esta congelada",
+        "rendimiento muy bajo",
+        "se congela windows"
+      ],
+      "responses": [
+        "⚡ **Optimización de Rendimiento:**\n1. Abre el Administrador de Tareas (`Ctrl + Shift + Esc`) y revisa el consumo de CPU y RAM.\n2. Cierra pestañas o programas pesados en segundo plano.\n3. Elimina archivos temporales presionando `Win + R`, escribe `%temp%` y borra el contenido.\n4. Reinicia tu equipo si lleva más de 24 horas encendido."
+      ]
+    },
+    {
+      "tag": "pantalla_azul",
+      "patterns": [
+        "me salio una pantalla azul",
+        "pantallazo azul bsod",
+        "error critico en windows",
+        "se reinicio sola mi computadora",
+        "pantalla azul de la muerte"
+      ],
+      "responses": [
+        "💻 **Error de Pantalla Azul (BSOD):**\n1. Toma foto o anota el código de error (ej: `MEMORY_MANAGEMENT` o `CRITICAL_PROCESS_DIED`).\n2. Desconecta dispositivos USB externos (memorias, discos duros, impresoras) y reinicia.\n3. Si ocurre al encender, inicia en **Modo Seguro** para desinstalar la última actualización o controlador instalados."
+      ]
+    },
+    {
+      "tag": "error_software",
+      "patterns": [
+        "un programa no abre",
+        "error al ejecutar aplicacion",
+        "se cierra solo el programa",
+        "software dañado",
+        "no funciona la aplicacion",
+        "falla un sistema"
+      ],
+      "responses": [
+        "⚙️ **Solución de Errores en Aplicaciones:**\n1. Ejecuta la aplicación como Administrador (clic derecho → *Ejecutar como administrador*).\n2. Revisa si hay alguna actualización pendiente del software.\n3. Repara la instalación desde *Configuración > Aplicaciones instaladas > Reparar*."
+      ]
+    },
+    {
+      "tag": "escalar_humano",
+      "patterns": [
+        "quiero hablar con una persona",
+        "comunicame con un agente",
+        "necesito soporte humano",
+        "hablar con soporte técnico real",
+        "crear un ticket de soporte",
+        "no me sirve esta respuesta"
+      ],
+      "responses": [
+        "👨‍💻 **Escalación a Soporte Nivel 2:**\nHe registrado tu solicitud. Un ingeniero de soporte revisará tu caso.\n\n📌 **Ticket N°:** `#TK-"
+      ]
+    }
+  ]
+}
